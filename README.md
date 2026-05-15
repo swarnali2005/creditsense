@@ -41,33 +41,37 @@ The models were evaluated using:
 - Jupyter Notebook
 - SMOTE (Imbalanced-learn)
 
-## Project Structure
+## 📁 Project Structure
+
+```text
 CreditSense/
-|
-|-- app.py
-|
-|-- data/
-|   └── german_credit_data.csv
-|
-|-- models/
-|   |-- creditsense_model.pkl
-|   └── creditsense_scaler.pkl
-|
-|-- notebooks/
-|   └── creditsense_model.ipynb
-|
-|-- reports/
-|   |-- credit_risk_distribution.png
-|   |-- age_distribution.png
-|   |-- credit_amount_by_risk.png
-|   |-- confusion_matrix.png
-|   |-- feature_importance.png
-|   |-- model_comparison.png
-|   |-- app_screenshot.png
-|   └── app_result.png
-|
-|-- requirements.txt
-└── README.md
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── data/
+│   └── german_credit_data.csv
+│
+├── models/
+│   ├── creditsense_model.pkl
+│   └── creditsense_scaler.pkl
+│
+├── notebooks/
+│   └── creditsense_model.ipynb
+│
+├── reports/
+│   ├── credit_risk_distribution.png
+│   ├── age_distribution.png
+│   ├── credit_amount_by_risk.png
+│   ├── confusion_matrix.png
+│   ├── feature_importance.png
+│   └── model_comparison.png
+│
+└── screenshots/
+    ├── app_screenshot.png
+    └── app_result.png
+```
 ## Dataset
 The dataset contains financial and behavioral information such as:
 - Age
